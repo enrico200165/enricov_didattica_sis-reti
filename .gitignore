@@ -1,0 +1,55 @@
+s
+*_ro.pdf
+
+
+*.db
+
+.~lock*
+delet*
+tex2*/**
+tex2pdf*
+
+step*/
+step*/**
+
+temp*
+temp*/**
+
+*.log
+*.aux
+
+
+# File eseguibili Windows
+*.exe
+
+# Oggetti di compilazione
+*.o
+*.obj
+
+# File temporanei e backup
+*~
+*.bak
+*.swp
+*.swo
+
+# Output dei compilatori
+*.out
+
+# Script temporanei
+check_link.cpp
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Archivi
+*.zip
+
+# Log
+*.log
+
+# Directory specifiche di build (opzionale)
+build/
