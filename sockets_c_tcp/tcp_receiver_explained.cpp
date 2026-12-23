@@ -88,7 +88,6 @@ int main() {
     ✅ Questo blocco di codice configura un indirizzo IP e una porta
        su cui il socket deve essere associato (bind) per ricevere connessioni o pacchetti.
 
-/*
     Definizione della struttura sockaddr_in
     ----------------------------------------
 
