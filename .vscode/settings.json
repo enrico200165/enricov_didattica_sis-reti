@@ -7,9 +7,9 @@
 "markdown.styles": [
     "./005_authoring_gen/themes/portrait.css"
 ],
-"python-envs.defaultPackageManager": "ms-python.python:conda",
+"python-envs.defaultPackageManager": "ms-python.python:pip",
 "plantuml.render": "Local",
 "plantuml.jar": "",
 "plantuml.server": "https://www.plantuml.com/plantuml",
-"python-envs.defaultEnvManager": "ms-python.python:conda"
+"python-envs.defaultEnvManager": "ms-python.python:system"
 }
